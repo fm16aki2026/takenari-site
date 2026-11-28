@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>茸成農園</title>
+<meta name="description" content="栃木県鹿沼市中粕尾の茸成農園。原木しいたけ・ひらたけ、そば、山椒を育て、見学や農作業への参加も受け付けています。株式会社茸成（認定農業者・農地所有適格法人）。">
+<link rel="canonical" href="https://takenari-agri.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="茸成農園">
+<meta property="og:description" content="栃木県鹿沼市中粕尾の茸成農園。原木しいたけ・ひらたけ、そば、山椒を育て、見学や農作業への参加も受け付けています。株式会社茸成（認定農業者・農地所有適格法人）。">
+<meta property="og:url" content="https://takenari-agri.com/">
+<meta property="og:image" content="https://takenari-agri.com/img/hero.jpg">
+<link rel="icon" href="https://takenari-agri.com/img/logo.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE 山あいの農園の案内。落ち着いて誠実、来たくなる温度
+   IDEA 農園の入口に立つ木の案内板と、山の谷を描いた一枚の絵
+   PICTURE 中粕尾の谷：重なる山並み、営農型太陽光の架台、下の畝、原木のほだ木と錦鯉の池
+   COLOUR 白地、杉の深緑（主）、ほだ木の茶（副）、錦鯉の朱（差し色）
+   TYPE Zen Kaku Gothic New 900 見出し + Noto Sans JP 本文
+   LAYOUT 上部に全幅の谷の絵、その左下の静かな空に名前。下は 信頼→参加→商品→アクセス の帯 */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a14);--ink:light-dark(#16211b,#e8efe9);--sub:light-dark(#4a5a50,#a9b8ad);--green:light-dark(#5f7542,#9db57a);--deep:light-dark(#292a26,#141512);--brown:light-dark(#6b4a32,#c49a72);--koi:#e3542a;--pale:light-dark(#f0f3ea,#1d1f1a);--line:light-dark(#d9ddd0,#3a3d35);--sky1:light-dark(#cfe6f2,#1b2b3a);--sky2:light-dark(#f4f8ee,#2b3a33);--m1:light-dark(#a9c6b2,#2d4a3a);--m2:light-dark(#6f9a7d,#24412f);--m3:light-dark(#3f7353,#1b3324);--field:light-dark(#86a85a,#3c5a2c)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Zen Kaku Gothic New","Noto Sans JP",sans-serif;line-height:1.15;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,4vw,42px);font-weight:900;word-break:keep-all;overflow-wrap:anywhere}
+h3{font-size:20px;font-weight:700}
+p{margin:0}
+a{color:inherit}
+img,svg{max-width:100%}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:8px 20px;flex-wrap:wrap;padding:10px max(5vw,16px)}
+.logo{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:20px;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:8px}
+.logo img{height:30px;width:auto;display:block}
+nav a.l{text-decoration:none;font-size:15px;padding:8px 2px;color:var(--sub)}
+nav a.l:hover{color:var(--green)}
+.cta{background:var(--koi);color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:999px;font-size:15px;white-space:nowrap}
+.cta:hover{filter:brightness(1.08)}
+.cta:focus-visible,nav a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--koi);outline-offset:2px}
+.hero{position:relative;min-height:clamp(460px,72svh,720px);overflow:hidden;background:#2a2c26;--ink:#fff}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(20,22,18,.78) 0%,rgba(20,22,18,.45) 45%,rgba(20,22,18,0) 75%)}
+.hero .txt{position:relative;z-index:2;color:#fff;max-width:1240px;margin:0 auto;padding:clamp(32px,6vw,80px) max(5vw,16px) 0}
+.hero h1{font-size:clamp(44px,8vw,88px);font-weight:900;color:#fff}
+.hero .place{font-size:clamp(16px,2vw,19px);font-weight:700;color:#fff;margin-top:10px}
+.hero .lead{max-width:30em;margin-top:14px;padding:10px 14px;border-radius:12px;color:#fff;font-size:clamp(16px,1.8vw,18px);color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.5)}
+.hero .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.ghost{border:2px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:700;padding:8px 18px;border-radius:999px;font-size:15px;background:color-mix(in srgb,var(--bg) 60%,transparent)}
+.hero .ghost{background:rgba(0,0,0,.3);border-color:#fff;color:#fff}
+.sec-head{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px 48px;align-items:end;margin-bottom:40px}
+.sec-head p{color:var(--sub)}
+.kicker{color:var(--koi);font-weight:700;font-size:15px;margin-bottom:10px}
+.trust{background:var(--deep);color:#e8efe9}
+.trust .sec-head p{color:#b9cbbf}
+.trust h2{color:#fff}
+.pillars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.pillar{background:color-mix(in srgb,#ffffff 6%,transparent);border:1px solid color-mix(in srgb,#ffffff 14%,transparent);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.pillar svg,.pillar img{width:100%;height:240px;display:block;object-fit:cover;border-radius:10px}
+.pillar h3{color:#fff}
+.pillar p{color:#c9d8cd;font-size:15.5px}
+.fact{display:flex;gap:10px;align-items:baseline;border-top:1px solid color-mix(in srgb,#ffffff 16%,transparent);padding-top:10px;margin-top:auto;font-size:14px;color:#e8efe9}
+.fact b{color:#ffb595;white-space:nowrap}
+.join{background:var(--pale)}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.plan{background:var(--bg);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.plan .pic{height:190px;background:var(--sky2)}
+.plan .pic img{width:100%;height:100%;object-fit:cover;display:block}
+.plan .pic svg{width:100%;height:100%;display:block}
+.plan .body{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.plan ul{margin:0;padding-left:1.2em;color:var(--sub);font-size:15px}
+.plan .status{margin-top:auto;font-size:14px;font-weight:700;color:var(--green)}
+.goods-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.good{border-top:4px solid var(--c,var(--green));padding-top:14px;display:flex;flex-direction:column;gap:8px}
+.good svg,.good img{width:100%;height:200px;display:block;background:var(--pale);border-radius:12px;object-fit:cover}
+.good p{color:var(--sub);font-size:15px}
+.note2{font-size:13px!important;color:var(--sub);margin:0}
+.shop .cta{background:#7fb76f}
+.shop .links{display:flex;gap:12px;flex-wrap:wrap}
+.shop{margin-top:36px;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;background:var(--pale);border-radius:16px;padding:20px 24px}
+.shop p{flex:1 1 20em}
+.access{background:var(--brown);color:#fff8f1}
+.access h2{color:#fff}
+.acc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+.valley{display:block;width:100%;height:220px;object-fit:cover;border-radius:14px;margin-top:18px}
+dl{margin:18px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 20px}
+dt{font-weight:700;white-space:nowrap}
+dd{margin:0}
+form{background:#fff8f1;color:#2a1d13;border-radius:16px;padding:24px;display:grid;gap:14px}
+label{font-weight:700;font-size:15px;display:grid;gap:6px}
+input,select,textarea{font:16px "Noto Sans JP",sans-serif;padding:10px 12px;border:1.5px solid #c9b29c;border-radius:10px;background:#fff;color:#2a1d13;width:100%}
+textarea{min-height:110px;resize:vertical}
+button{font:700 16px "Noto Sans JP",sans-serif;background:var(--koi);color:#fff;border:0;border-radius:999px;padding:12px 22px;min-height:46px;cursor:pointer;justify-self:start}
+.done{display:none;background:#e7f3ea;color:#123826;border-radius:10px;padding:12px 14px;font-size:15px}
+.note{font-size:13px;color:#e9d6c4;margin-top:16px}
+footer{background:var(--deep);color:#b9cbbf;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media(max-width:900px){.pillars,.plans{grid-template-columns:minmax(0,1fr)}.goods-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sec-head,.acc{grid-template-columns:minmax(0,1fr)}.pillar{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:8px 20px}.pillar svg,.pillar img{grid-row:span 3;height:100%;min-height:160px}}
+@media(max-width:600px){nav a.l{display:none}.pillar{display:flex}.pillar img{height:200px}.goods-grid{grid-template-columns:minmax(0,1fr)}.hero{min-height:560px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+@keyframes swim{from{transform:translateX(0)}to{transform:translateX(-46px)}}
+.koi{animation:swim 7s ease-in-out infinite alternate}
+</style>
+</head>
+<body>
+
+<nav aria-label="メインメニュー"><div class="wrap">
+  <a class="logo" href="#top"><img src="img/logo.png" alt="" width="37" height="30">茸成農園</a>
+  <a class="l" href="#about">取り組み</a>
+  <a class="l" href="#works">実績</a>
+  <a class="l" href="#join">参加・来園</a>
+  <a class="l" href="#goods">商品</a>
+  <a class="l" href="#access">アクセス</a>
+  <a class="cta" href="#access">お問い合わせ</a>
+</div></nav>
+
+<header class="hero" id="top">
+  <img class="bg" src="img/hero.jpg" alt="営農型太陽光パネルの下に畝が並ぶ畑">
+  <div class="txt">
+    <h1>茸成農園</h1>
+    <p class="place">栃木県鹿沼市 中粕尾</p>
+    <p class="lead">山あいの谷で、原木きのこ、そば、薬味を育てています。畑の上の太陽光パネルは、作物を守る屋根の役目も担います。</p>
+    <div class="btns"><a class="cta" href="#join">農園に参加する</a><a class="ghost" href="#about">取り組みを見る</a></div>
+  </div>
+</header>
+
+<section class="band trust" id="about"><div class="wrap">
+  <div class="sec-head">
+    <div><p class="kicker">私たちの取り組み</p><h2>太陽の光を、電気と作物で分け合う</h2></div>
+    <p>茸成農園は、株式会社茸成が営む農園です。電気工事と太陽光発電の運営を本業とするグループの一員として、発電と農業を同じ土地で組み合わせています。机上の計算より、現場で確かめた結果を大切にしています。</p>
+  </div>
+  <div class="pillars">
+    <article class="pillar">
+      <img src="img/pv.jpg" alt="パネルの下で耕した畝" loading="lazy">
+      <h3>営農型太陽光発電</h3>
+      <p>畑の上に高い架台を組み、パネルを並べています。パネルは発電するだけでなく、強い日差しや雨をやわらげる「植物のための環境フィルター」として使っています。</p>
+      <p class="fact"><b>試験中</b>架台の中央部で朝倉山椒を高畝マルチ栽培</p>
+    </article>
+    <article class="pillar">
+      <img src="img/kinokoroof.jpg" alt="太陽光パネルを屋根にしたきのこ小屋の内部" loading="lazy">
+      <h3>原木きのこ</h3>
+      <p>きのこ小屋の屋根も太陽光パネルです。パネルの隙間からこぼれる光と日陰が、きのこに合った環境をつくります。約2,000㎡で、しいたけとひらたけをほだ木で育てています。原木は放射性セシウム検査で基準値以下を確認し、出荷前にも検体を検査します。</p>
+      <p class="fact"><b>検査済み</b>原木の放射性セシウムは基準値以下</p>
+    </article>
+    <article class="pillar">
+      <img src="img/koi.jpg" alt="錦鯉の水槽と水耕の棚がつながるアクアポニクスのイメージ" loading="lazy">
+      <h3>水と命の循環</h3>
+      <p>パネルに降った雨をタンクに集め、錦鯉・メダカ・エビの水槽へ。魚の水で薬味や水草を育てる、アクアポニクスの循環に取り組んでいます。</p>
+      <p class="fact"><b>循環</b>雨水 → 錦鯉の池 → 薬味・水草（画像はイメージです）</p>
+    </article>
+    <article class="pillar">
+      <img src="img/clover.jpg" alt="パネルの下を覆うクローバー" loading="lazy">
+      <h3>地面を覆う、草を刈る</h3>
+      <p>パネルの下はクローバーなどの草花で覆い、土の流出と雑草を抑えています。刈り込みはリモコン式の草刈りロボットで行い、人の手間を減らしています。</p>
+      <p class="fact"><b>省力化</b>グランドカバー ＋ 草刈りロボット</p>
+    </article>
+  </div>
+</div></section>
+
+<section class="band" id="works"><div class="wrap">
+  <div class="sec-head">
+    <div><p class="kicker">実績</p><h2>発電所での営農と草刈り</h2></div>
+    <p>グループの発電所の下で植物を育て、発電所の草刈りも引き受けています。電気をつくる土地を、農業の現場としても使っています。</p>
+  </div>
+  <div class="pillars">
+    <article class="pillar">
+      <img src="img/gajumaru.jpg" alt="発電所の下で育てているガジュマルの鉢" loading="lazy">
+      <h3>観葉植物：ガジュマル</h3>
+      <p>自社の発電所の下で、ガジュマルを育てています。</p>
+      <p class="fact"><b>茨城県つくば市</b>発電所（認定容量 49.5kW）</p>
+    </article>
+    <article class="pillar">
+      <img src="img/monstera_pv.jpg" alt="発電所の下で育てているモンステラ" loading="lazy">
+      <h3>観葉植物：モンステラ</h3>
+      <p>自社の発電所の下で、モンステラを育てています。</p>
+      <p class="fact"><b>栃木県鹿沼市</b>発電所（認定容量 49.5kW）</p>
+    </article>
+    <article class="pillar">
+      <img src="img/potato.jpg" alt="営農型の発電所の下で掘り上げたじゃがいも" loading="lazy">
+      <h3>作物：じゃがいも</h3>
+      <p>営農型の発電所の下の畑で、じゃがいもを育てています。発電した電気は自家消費に使っています。</p>
+      <p class="fact"><b>茨城県つくば市</b>営農型発電所（自家消費・最大出力 100kW）</p>
+    </article>
+    <article class="pillar">
+      <img src="img/mower.jpg" alt="発電所の架台の前に並ぶ赤い草刈りロボット" loading="lazy">
+      <h3>発電所の草刈り</h3>
+      <p>グループの発電所の草刈りを引き受けています。リモコン式の草刈りロボットで、営農型・野立ての発電所を刈り込みます。</p>
+      <p class="fact"><b>受託</b>草刈りロボット（最大出力 75馬力）</p>
+    </article>
+  </div>
+</div></section>
+
+<section class="band join" id="join"><div class="wrap">
+  <div class="sec-head">
+    <div><p class="kicker">参加・来園</p><h2>見に来る、育てる、手伝う</h2></div>
+    <p>農園はこれから少しずつ開いていきます。関わり方は三つ。気になるものがあれば、下のお問い合わせから気軽にご連絡ください。準備が整いしだい順にご案内します。</p>
+  </div>
+  <div class="plans" id="plans"></div>
+</div></section>
+
+<section class="band" id="goods"><div class="wrap">
+  <div class="sec-head">
+    <div><p class="kicker">商品</p><h2>谷で育ったものを、食卓と部屋へ</h2></div>
+    <p>農園でとれたものは、通販でもお届けしています。季節や生育の状況によって、出せるものが変わります。</p>
+  </div>
+  <div class="goods-grid" id="goodsGrid"></div>
+  <div class="shop">
+    <p><b>通販について</b><br>観葉植物や園芸用の土（野菜の土・苔の土・赤玉土・鹿沼土など）は、グループのオンラインショップ「Lei Flower Garden」で販売しています。きのこの直送はお問い合わせください。</p>
+    <div class="links"><a class="cta" href="https://shop.lei-fg.com/">Lei Flower Garden を見る</a><a class="ghost" href="#access">きのこを問い合わせる</a></div>
+  </div>
+</div></section>
+
+<section class="band access" id="access"><div class="wrap acc">
+  <div>
+    <p class="kicker" style="color:#ffd0bb">アクセス・お問い合わせ</p>
+    <h2>中粕尾の谷へ</h2>
+    <img class="valley" src="img/valley.jpg" alt="杉山を背にした太陽光パネル" loading="lazy">
+    <p style="margin-top:14px">鹿沼の市街地から粕尾峠方面へ、山あいの道を進んだ先にあります。来園は予約制です。</p>
+    <dl>
+      <dt>農園名</dt><dd>茸成農園</dd>
+      <dt>運営</dt><dd>株式会社茸成</dd>
+      <dt>所在地</dt><dd>栃木県鹿沼市中粕尾</dd>
+      <dt>来園</dt><dd>予約制（見学・参加とも）</dd>
+      <dt>電話</dt><dd>調整中</dd>
+      <dt>メール</dt><dd><a href="mailto:info.takenari.sales@gmail.com">info.takenari.sales@gmail.com</a></dd>
+    </dl>
+    <p class="note">お問い合わせは、メールでお願いします。</p>
+  </div>
+  <form id="f" novalidate>
+    <label for="q-name">お名前<input id="q-name" name="name" autocomplete="name" required></label>
+    <label for="q-mail">メールアドレス<input id="q-mail" name="mail" type="email" autocomplete="email" required></label>
+    <label for="q-kind">ご用件<select id="q-kind" name="kind">
+      <option>見学したい</option><option>貸し農園に興味がある</option><option>錦鯉オーナーに興味がある</option><option>農作業を手伝いたい</option><option>商品・取引について</option><option>その他</option>
+    </select></label>
+    <label for="q-msg">内容<textarea id="q-msg" name="msg" placeholder="来園の希望日、人数など"></textarea></label>
+    <button type="submit">内容を確認する</button>
+    <p class="done" id="done" role="status"></p>
+  </form>
+</div></section>
+
+<footer class="band" style="padding-block:28px"><div class="wrap">
+  <span>© 株式会社茸成　茸成農園（栃木県鹿沼市中粕尾）</span>
+  <span><a href="https://shop.lei-fg.com/">オンラインショップ</a>　<a href="https://www.instagram.com/handy.garden/">Instagram</a>　<a href="https://handy-group.com/">Handyグループ</a></span>
+</div></footer>
+
+<script>
+{
+const NS='http://www.w3.org/2000/svg';
+let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+
+/* 谷の絵 */
+const sc=document.getElementById('scene');if(sc){
+let g='';
+g+='<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky1)"/><stop offset="1" stop-color="var(--sky2)"/></linearGradient>'+
+'<linearGradient id="pv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2c5680"/><stop offset="1" stop-color="#173452"/></linearGradient>'+
+'<linearGradient id="pond" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7cb8da"/><stop offset="1" stop-color="#3f7ea6"/></linearGradient></defs>';
+g+='<rect width="1600" height="720" fill="url(#sky)"/>';
+g+='<circle cx="1380" cy="120" r="46" fill="#ffe08a" opacity=".9"/>';
+g+='<path d="M0 360 C160 250 300 300 430 240 C560 180 700 290 860 230 C1010 170 1140 250 1280 200 C1420 150 1520 220 1600 200 V720 H0z" fill="var(--m1)"/>';
+g+='<path d="M0 430 C140 350 280 400 420 340 C580 280 720 380 880 330 C1040 280 1180 350 1340 300 C1460 270 1540 310 1600 300 V720 H0z" fill="var(--m2)"/>';
+// 杉林
+for(let i=0;i<70;i++){const x=i*24+rnd()*10,b=420+Math.sin(i*.35)*28+rnd()*12,h=50+rnd()*40;g+='<path d="M'+(x-11)+' '+b+' L'+x+' '+(b-h)+' L'+(x+11)+' '+b+'z" fill="var(--m3)"/>';}
+g+='<path d="M0 470 C200 440 400 470 640 455 C900 440 1200 470 1600 450 V720 H0z" fill="var(--m3)"/>';
+// 畑
+g+='<path d="M0 520 C300 500 700 510 1000 505 C1250 500 1450 510 1600 500 V720 H0z" fill="var(--field)"/>';
+for(let r=0;r<6;r++){const y=548+r*28;g+='<path d="M560 '+y+' H1600" stroke="#6b4a32" stroke-opacity=".35" stroke-width="10"/>';for(let x=580;x<1600;x+=34){const s=8+rnd()*6;g+='<path d="M'+x+' '+(y-3)+' q'+(s/2)+' -'+(s*1.8)+' '+s+' 0z" fill="#3f7a35"/>';}}
+// 太陽光架台
+for(let k=0;k<3;k++){const y0=470+k*62,x0=640+k*30;
+  for(let x=x0;x<1600;x+=170){g+='<rect x="'+x+'" y="'+(y0-6)+'" width="7" height="'+(96)+'" fill="#8a97a6"/>';}
+  g+='<path d="M'+(x0-20)+' '+(y0-8)+' L1600 '+(y0-26)+' L1600 '+(y0-6)+' L'+(x0-20)+' '+(y0+12)+'z" fill="url(#pv)"/>';
+  g+='<path d="M'+(x0-20)+' '+(y0-8)+' L1600 '+(y0-26)+' L1600 '+(y0-22)+' L'+(x0-20)+' '+(y0-4)+'z" fill="#7ea6cc"/>';
+  for(let x=x0+40;x<1600;x+=60){g+='<path d="M'+x+' '+(y0-8-((x-x0+20)*18/(1620-x0)))+' v20" stroke="#0f2538" stroke-width="1.5"/>';}
+  g+='<path d="M'+(x0-20)+' '+(y0+14)+' L1600 '+(y0-4)+' L1600 '+(y0+30)+' L'+(x0-20)+' '+(y0+44)+'z" fill="#000" opacity=".12"/>';
+}
+// ほだ木
+const lx=110,ly=640;
+for(let i=0;i<9;i++){const x=lx+i*42;g+='<path d="M'+(x-30)+' '+(ly+10)+' L'+(x+20)+' '+(ly-120)+'" stroke="#5a3d28" stroke-width="22" stroke-linecap="round"/><path d="M'+(x-30)+' '+(ly+10)+' L'+(x+20)+' '+(ly-120)+'" stroke="#86613f" stroke-width="7" stroke-linecap="round" transform="translate(-6 0)"/>';
+  for(let m=0;m<2;m++){const t=.3+m*.35+rnd()*.1,mx=x-30+50*t,my=ly+10-130*t;g+='<ellipse cx="'+(mx+12)+'" cy="'+my+'" rx="11" ry="6" fill="#7a5034"/><ellipse cx="'+(mx+12)+'" cy="'+(my-2)+'" rx="9" ry="3" fill="#a77850"/>';}}
+g+='<path d="M60 '+(ly-128)+' L'+(lx+390)+' '+(ly-128)+'" stroke="#5a3d28" stroke-width="10" stroke-linecap="round"/>';
+g+='<rect x="0" y="'+(ly+8)+'" width="560" height="90" fill="#4c6b33"/>';
+// 池と錦鯉
+g+='<ellipse cx="420" cy="690" rx="230" ry="46" fill="url(#pond)"/><ellipse cx="420" cy="684" rx="200" ry="30" fill="#8cc6e4" opacity=".55"/>';
+g+='<g class="koi"><path d="M360 686q22-12 44 0q-22 12-44 0z" fill="#e3542a"/><path d="M404 686l14-8v16z" fill="#e3542a"/><path d="M372 682q8-4 14 0" stroke="#fff" stroke-width="5" fill="none"/>'+
+'<path d="M470 698q18-10 36 0q-18 10-36 0z" fill="#fff4e8"/><path d="M506 698l12-7v14z" fill="#fff4e8"/><circle cx="484" cy="696" r="5" fill="#e3542a"/></g>';
+sc.innerHTML=g;}
+
+/* ほだ木の小さな絵 */
+let lg='<rect x="0" y="104" width="300" height="16" fill="#4c6b33"/>';
+for(let i=0;i<6;i++){const x=50+i*42;lg+='<path d="M'+(x-22)+' 108 L'+(x+18)+' 10" stroke="#5a3d28" stroke-width="18" stroke-linecap="round"/>';
+ lg+='<ellipse cx="'+(x+4)+'" cy="'+(70-i%2*20)+'" rx="10" ry="5" fill="#7a5034"/><ellipse cx="'+(x-6)+'" cy="'+(92-i%3*8)+'" rx="8" ry="4" fill="#e9dcc8"/>';}
+lg+='<path d="M14 14 H290" stroke="#5a3d28" stroke-width="8" stroke-linecap="round"/>';
+const lgEl=document.getElementById('logs');if(lgEl)lgEl.innerHTML=lg;
+
+/* 参加プラン */
+const plans=[
+ {t:'見学・来園',img:'img/hut.jpg',alt:'山を背にしたきのこ小屋',d:'谷の農園と、太陽光パネルの下の畑を歩いて見学できます。',li:['営農型太陽光の架台と畝','原木きのこのほだ場','錦鯉の池と水の循環'],s:'予約制でご案内',pic:'<rect width="300" height="150" fill="var(--sky2)"/><path d="M0 110 C80 80 160 100 300 80 V150 H0z" fill="var(--m2)"/><circle cx="120" cy="86" r="9" fill="#6b4a32"/><rect x="112" y="95" width="16" height="30" rx="7" fill="#e3542a"/><circle cx="150" cy="92" r="7" fill="#6b4a32"/><rect x="144" y="99" width="12" height="24" rx="6" fill="#1f5a3a"/><path d="M190 128 L210 70 L230 128z" fill="var(--m3)"/><path d="M230 128 L248 80 L266 128z" fill="var(--m3)"/>'},
+ {t:'貸し農園',img:'img/strawberry.jpg',alt:'パネルの屋根の下で育つイチゴのタワー鉢',d:'区画を借りて、自分の作物を育てられます。道具や水は農園で用意します。',li:['パネルの下の区画も検討中','栽培の相談にのります','収穫は持ち帰りできます'],s:'参加者を募集予定',pic:'<rect width="300" height="150" fill="var(--sky2)"/><rect y="70" width="300" height="80" fill="var(--field)"/><g stroke="#6b4a32" stroke-opacity=".4" stroke-width="8"><path d="M0 90H300"/><path d="M0 112H300"/><path d="M0 134H300"/></g><path d="M100 70V150M200 70V150" stroke="#fff" stroke-width="3" stroke-dasharray="6 6"/><g fill="#3f7a35"><path d="M40 88q6-16 12 0z"/><path d="M140 110q6-18 12 0z"/><path d="M240 132q6-16 12 0z"/><path d="M60 132q6-14 12 0z"/></g>'},
+ {t:'錦鯉オーナー・農作業',img:'img/cafe.jpg',alt:'錦鯉の水槽と緑に囲まれた温室カフェのイメージ',note:'画像はイメージです',d:'池の錦鯉のオーナーになる、または軽作業から農作業を手伝う関わり方です。',li:['錦鯉の成長を見に来られます','作業は手順を決めた軽作業から','短時間・単発でも参加できる形を準備中'],s:'参加者を募集予定',pic:'<rect width="300" height="150" fill="#4f8fb8"/><ellipse cx="150" cy="80" rx="140" ry="50" fill="#77b3d6"/><g class="koi"><path d="M90 76q30-16 60 0q-30 16-60 0z" fill="#e3542a"/><path d="M150 76l18-10v20z" fill="#e3542a"/><path d="M104 72q10-5 18 0" stroke="#fff" stroke-width="6" fill="none"/><path d="M170 106q24-12 48 0q-24 12-48 0z" fill="#fff4e8"/><path d="M218 106l14-8v16z" fill="#fff4e8"/><circle cx="188" cy="104" r="6" fill="#e3542a"/></g>'}
+];
+document.getElementById('plans').innerHTML=plans.map(p=>'<article class="plan"><div class="pic">'+(p.img?'<img src="'+p.img+'" alt="'+p.alt+'" loading="lazy">':'<svg viewBox="0 0 300 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'+p.pic+'</svg>')+'</div><div class="body"><h3>'+p.t+'</h3>'+(p.note?'<p class="note2">'+p.note+'</p>':'')+'<p>'+p.d+'</p><ul>'+p.li.map(x=>'<li>'+x+'</li>').join('')+'</ul><p class="status">'+p.s+'</p></div></article>').join('');
+
+/* 商品 */
+const goods=[
+ {t:'原木しいたけ・ひらたけ',img:'img/logs2.jpg',alt:'きのこ小屋の前に積んだ原木',d:'ほだ木で時間をかけて育てたきのこ。出荷前に検体検査を行います。',c:'#6b4a32',pic:'<g><rect x="0" y="86" width="300" height="24" fill="#c9b29c"/><path d="M90 70c0-26 20-38 46-38s46 12 46 38c-14 6-78 6-92 0z" fill="#7a5034"/><path d="M100 60c10-14 60-14 72 0" stroke="#a77850" stroke-width="5" fill="none"/><rect x="126" y="66" width="20" height="24" rx="8" fill="#e9dcc8"/><path d="M190 80c0-14 12-22 28-22s28 8 28 22c-8 3-48 3-56 0z" fill="#d8cdbb"/><rect x="211" y="78" width="13" height="12" rx="5" fill="#f2ebdf"/></g>'},
+ {t:'そば',img:'img/soba.jpg',alt:'山を背にしたそばの花畑',note:'写真はイメージです',d:'農園の畑で育てているそば。畑の地面を覆い、草を抑える役目もあります。',c:'#86a85a',pic:'<g><rect x="0" y="90" width="300" height="20" fill="#86a85a"/>'+Array.from({length:14},(_,i)=>'<path d="M'+(20+i*20)+' 90 V'+(48+(i%3)*8)+'" stroke="#5d9a52" stroke-width="3"/><circle cx="'+(20+i*20)+'" cy="'+(44+(i%3)*8)+'" r="7" fill="#fff"/><circle cx="'+(20+i*20)+'" cy="'+(44+(i%3)*8)+'" r="2.5" fill="#e8a0b0"/>').join('')+'</g>'},
+ {t:'薬味・山椒',img:'img/sansho.jpg',alt:'山椒の若木',d:'山椒や、魚の水で育てるアクアポニクスの薬味。そばに添える香りものが中心です。',c:'#3f7a35',pic:'<g><path d="M80 100h140l-14-30H94z" fill="#d9d4c6"/><g fill="#3f7a35"><path d="M110 70q-10-36 6-50q4 30-6 50z"/><path d="M130 70q-4-44 12-56q2 36-12 56z"/><path d="M150 70q4-40 22-48q-6 34-22 48z"/><path d="M170 70q10-30 28-34q-10 26-28 34z"/></g></g>'},
+ {t:'コケ・水草',img:'img/moss.jpg',alt:'スギゴケ',d:'アヌビアスなどの水草やコケ。水槽やテラリウム向けにお届けします。',c:'#4f8fb8',pic:'<g><rect x="90" y="24" width="120" height="80" rx="8" fill="#a9d3ea" stroke="#4f8fb8" stroke-width="4"/><rect x="94" y="84" width="112" height="16" fill="#9b8466"/><g fill="#2f6b3a"><ellipse cx="124" cy="72" rx="8" ry="16" transform="rotate(-20 124 72)"/><ellipse cx="140" cy="66" rx="8" ry="20"/><ellipse cx="156" cy="72" rx="8" ry="16" transform="rotate(20 156 72)"/></g><ellipse cx="186" cy="84" rx="16" ry="7" fill="#5d9a52"/></g>'}
+];
+goods.push({t:'観葉植物',img:'img/sanse.jpg',alt:'鉢に植えたサンセベリア',d:'パネルの屋根の下の温室で育てたサンセベリアなど。Lei Flower Gardenでお届けします。',c:'#5f7542'},
+ {t:'園芸用の土',img:'img/soil.jpg',alt:'鹿沼土を掘り出す重機',d:'自社で掘り出した鹿沼土をはじめ、野菜の土や苔の土をブレンドしています。',c:'#c9862f'});
+document.getElementById('goodsGrid').innerHTML=goods.map(x=>'<article class="good" style="--c:'+x.c+'">'+(x.img?'<img src="'+x.img+'" alt="'+x.alt+'" loading="lazy">':'<svg viewBox="0 0 300 110" preserveAspectRatio="xMidYMid meet" aria-hidden="true">'+x.pic+'</svg>')+'<h3>'+x.t+'</h3><p>'+x.d+'</p>'+(x.note?'<p class="note2">'+x.note+'</p>':'')+'</article>').join('');
+
+/* お問い合わせ（送信先が未設定のため確認表示のみ） */
+const f=document.getElementById('f'),done=document.getElementById('done');
+f.addEventListener('submit',e=>{e.preventDefault();
+  const n=document.getElementById('q-name').value.trim(),m=document.getElementById('q-mail').value.trim(),k=document.getElementById('q-kind').value;
+  done.style.display='block';
+  if(!n||!m){done.textContent='お名前とメールアドレスを入力してください。';return;}
+  done.textContent=n+' 様、「'+k+'」の内容を確認しました。現在このフォームは準備中のため、お手数ですが info.takenari.sales@gmail.com までメールでお送りください。';
+});
+}
+</script>
+</body>
+</html>
